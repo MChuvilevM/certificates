@@ -22,7 +22,8 @@
 ### ᛉ SQL — Средний уровень (Минцифры России)
 * **Формат:** Теория и практика | **Срок действия:** до 28.11.2027
 
-![Сертификат Минцифры России: SQL Средний уровень](https://github.com/user-attachments/assets/78f1b57d-f9e0-4e5b-8b1f-e669e5729da6)
+![Сертификат Минцифры России: SQL Средний уровень](<img width="595" height="863" alt="firefox_x34Q6gNEP7" src="https://github.com/user-attachments/assets/15a2a197-ff94-4ce3-89b9-2fd1ccd426e4" />
+)
 
 ---
 
