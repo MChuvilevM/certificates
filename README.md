@@ -2,9 +2,24 @@
 
 ### ᛟ Сертификаты Минцифры России (hh.ru)
 
-| **Git — Продвинутый уровень** (Теория, до 28.11.2027) | **SQL — Средний уровень** (Теория и практика, до 28.11.2027) |
-| :---: | :---: |
-| ![Сертификат Минцифры России: Git Продвинутый уровень](https://github.com/user-attachments/assets/b432f908-c8f5-4e42-88f5-3632673eabff) | ![Сертификат Минцифры России: SQL Средний уровень](https://github.com/user-attachments/assets/15a2a197-ff94-4ce3-89b9-2fd1ccd426e4) |
+<table>
+  <tr>
+    <th align="center"><b>Git — Продвинутый уровень</b><br><sub>Теория, до 28.11.2027</sub></th>
+    <th align="center"><b>SQL — Средний уровень</b><br><sub>Теория и практика, до 28.11.2027</sub></th>
+    <th align="center"><b>API — Уровень</b><br><sub>Теория / практика, до ДД.ММ.ГГГГ</sub></th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/b432f908-c8f5-4e42-88f5-3632673eabff" alt="Сертификат Минцифры России: Git Продвинутый уровень" width="595" height="863">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/15a2a197-ff94-4ce3-89b9-2fd1ccd426e4" alt="Сертификат Минцифры России: SQL Средний уровень" width="595" height="863">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/33a316fb-3b89-474d-a4ad-e7c39d1003b0" alt="Сертификат Минцифры России: API" width="595" height="863">
+    </td>
+  </tr>
+</table>
 
 ---
 
