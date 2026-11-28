@@ -6,7 +6,7 @@
   <tr>
     <th align="center"><b>Git — Продвинутый уровень</b><br><sub>Теория, до 28.11.2027</sub></th>
     <th align="center"><b>SQL — Средний уровень</b><br><sub>Теория и практика, до 28.11.2027</sub></th>
-    <th align="center"><b>API — Уровень</b><br><sub>Теория / практика, до ДД.ММ.ГГГГ</sub></th>
+    <th align="center"><b>API — Уровень</b><br><sub>Теория / практика, до 28.11.2027</sub></th>
   </tr>
   <tr>
     <td align="center">
