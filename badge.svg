@@ -1,0 +1,9 @@
+<svg xmlns="http://w3.org" width="165" height="22" role="img" aria-label="GitHub: Сертификаты">
+  <rect width="60" height="22" rx="4" fill="#24292e"/>
+  <rect x="56" width="109" height="22" rx="4" fill="#2ea44f"/>
+  <rect x="56" width="6" height="22" fill="#2ea44f"/>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
+    <text x="30" y="15">GitHub</text>
+    <text x="110" y="15" font-weight="bold">Сертификаты</text>
+  </g>
+</svg>
