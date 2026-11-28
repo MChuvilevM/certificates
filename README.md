@@ -1,5 +1,6 @@
 ## ᚱ Оригиналы документов
 
+
 ### ᛟ Сертификаты Минцифры России (hh.ru)
 
 <table>
@@ -10,7 +11,7 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/b432f908-c8f5-4e42-88f5-3632673eabff" alt="Сертификат Минцифры России: Git Продвинутый уровень" width="595" height="863">
+      <img src="https://github.com/user-attachments/assets/29211042-a368-4ae8-af0e-88074ed2a08c" alt="Сертификат Минцифры России: Git Продвинутый уровень" width="595" height="863">
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/15a2a197-ff94-4ce3-89b9-2fd1ccd426e4" alt="Сертификат Минцифры России: SQL Средний уровень" width="595" height="863">
