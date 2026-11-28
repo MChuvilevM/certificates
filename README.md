@@ -12,6 +12,8 @@
 
 * **Детализация:** Объекты и их использование (4/5), Файловая система и CSV (4/5), Потоки данных и scriptblock (4/5), Мониторинг и автоматизация (4/5), Оптимизация и устранение неполадок (4/5), Модули (4/5).
 
-| **PowerShell — Средний уровень** (Хабр Карьера, бессрочно) |
-| :---: |
-| ![Отчёт оценки навыка PowerShell Middle на Хабр Карьере](https://github.com/user-attachments/assets/e4b9f5d2-d2d9-4424-920c-570c2e6ccb2f) |
+<div align="center">
+
+![Отчёт оценки навыка PowerShell Middle на Хабр Карьере](https://github.com/user-attachments/assets/e4b9f5d2-d2d9-4424-920c-570c2e6ccb2f)
+
+</div>
