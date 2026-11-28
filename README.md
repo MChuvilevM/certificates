@@ -15,18 +15,18 @@
 ### ᛟ Git — Продвинутый уровень (Минцифры России)
 * **Формат:** Теория | **Срок действия:** до 28.11.2027
 
-https://github.com/user-attachments/assets/b432f908-c8f5-4e42-88f5-3632673eabff
+![Сертификат Минцифры России: Git Продвинутый уровень](https://github.com/user-attachments/assets/b432f908-c8f5-4e42-88f5-3632673eabff)
 
 ---
 
 ### ᛉ SQL — Средний уровень (Минцифры России)
 * **Формат:** Теория и практика | **Срок действия:** до 28.11.2027
 
-https://github.com/user-attachments/assets/78f1b57d-f9e0-4e5b-8b1f-e669e5729da6
+![Сертификат Минцифры России: SQL Средний уровень](https://github.com/user-attachments/assets/78f1b57d-f9e0-4e5b-8b1f-e669e5729da6)
 
 ---
 
 ### ᛟ PowerShell — Средний уровень (Хабр Карьера)
 * **Детализация:** Объекты и их использование (4/5), Файловая система и CSV (4/5), Потоки данных и scriptblock (4/5), Мониторинг и автоматизация (4/5), Оптимизация и устранение неполадок (4/5), Модули (4/5).
 
-https://github.com/user-attachments/assets/e4b9f5d2-d2d9-4424-920c-570c2e6ccb2f
+![Отчёт оценки навыка PowerShell Middle на Хабр Карьере](https://github.com/user-attachments/assets/e4b9f5d2-d2d9-4424-920c-570c2e6ccb2f)
