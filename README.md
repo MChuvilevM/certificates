@@ -1,3 +1,6 @@
+<p align="center">
+  <img width="48" height="34" alt="1c_small" src="https://github.com/user-attachments/assets/ec4acbca-f121-4b9f-8b68-b77ea74a241a" />
+</p>
 ### ᛟ Сертификаты Минцифры России (hh.ru)
 
 <table>
